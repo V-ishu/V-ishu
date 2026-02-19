@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Vishakha 👋
 
-<!--
-**V-ishu/V-ishu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineer with over 2.5+ years of experience building backend systems and data pipelines in Python.
 
-Here are some ideas to get you started:
+## 🛠️ What I work with
+- **Languages:** Python, SQL, Java
+- **Core Skills:** Data Pipelines, ETL, Backend Systems, REST APIs
+- **Tools:** Git, Linux, Oracle DB
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Current Projects
+- **[data-sentinel](https://github.com/V-ishu/data-sentinel)** — A Python-based data validation framework for detecting schema drift, null violations, and row mismatches across SQL databases
+
+## 📫 Reach me
+- Email: vishakhabarahdia249@gmail.com
+- LinkedIn: https://www.linkedin.com/in/vishakha-barahdia
